@@ -62,13 +62,14 @@ document.addEventListener('DOMContentLoaded', () => {
     );
 
     animate(
-      '#stickerLeft',
-      { y: [-4, 5], rotate: [-5, -3] },
+      '#heroProfileImg',
+      { y: [-6, 6] },
       {
-        duration: 2.4,
+        duration: 2.8,
+        delay: 1.0,
         repeat: Infinity,
         direction: 'alternate',
-        easing: 'ease-in-out'
+        easing: 'ease-in-out',
       }
     );
 
