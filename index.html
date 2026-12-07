@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fhara Diva — Personal Digital CV &amp; Creative Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,600&family=Caveat:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Devicon CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+
+    <!-- Lenis Smooth Scroll & Motion CDN -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/lenis@1.1.18/dist/lenis.css"
+    />
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-grid-pattern">
+    <!-- ========================================================================
+       FLOATING GLASS PILL NAVBAR (7 MENU UTAMA SESUAI KETENTUAN)
+       ======================================================================== -->
+    <div class="navbar-wrapper">
+      <header class="navbar" id="navbar">
+        <div class="nav-container">
+          <a href="#home" class="nav-logo">
+            <span class="dot"></span> FHARA DIVA
+          </a>
+
+          <nav aria-label="Primary Navigation">
+            <ul class="nav-links" id="navLinks">
+              <li><a href="#home" class="nav-link active">Home</a></li>
+              <li><a href="#about" class="nav-link">About Me</a></li>
+              <li><a href="#education" class="nav-link">Education</a></li>
+              <li><a href="#skills" class="nav-link">Skills</a></li>
+              <li>
+                <a href="#experience" class="nav-link"
+                  >Experience &amp; Achievement</a
+                >
+              </li>
+              <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+              <li><a href="#contact" class="nav-link">Contact Me</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-actions">
+            <button
+              class="theme-toggle motion-btn"
+              id="themeToggle"
+              aria-label="Ganti Mode Gelap atau Terang"
+              title="Dark / Light Mode"
+            >
+              <i data-lucide="moon" id="themeIcon"></i>
+            </button>
+
+            <button
+              class="menu-toggle motion-btn"
+              id="menuToggle"
+              aria-label="Buka Menu Navigasi"
+              aria-expanded="false"
+            >
+              <i data-lucide="menu"></i>
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <main>
+      <!-- ======================================================================
+           SECTION 1: HOME
+           ====================================================================== -->
+      <section class="hero" id="home">
+        <div class="container hero-wrapper">
+          <h1 class="hero-masthead" aria-hidden="true">PORTOFOLIO</h1>
+
+          <div class="hero-stage">
+            <div class="sticker-pill left" id="stickerLeft">
+              <i data-lucide="sparkles" size="16"></i> UI/UX &amp; System Flow
+            </div>
+
+            <div class="hero-cutout-wrap" id="heroCutout">
+              <img
+                id="heroProfileImg"
+                src="assets/images/Foto3.png"
+                alt="Foto Profil Fhara Diva"
+                class="hero-cutout-img"
+                decoding="sync"
+              />
+            </div>
+
+            <div class="sticker-pill right" id="stickerRight">
+              <i data-lucide="code-2" size="16"></i> Sistem Informasi &bull; Sem
+              7
+            </div>
+          </div>
+
+          <div class="hero-identity-box motion-reveal">
+            <div class="hero-name-lockup">
+              <span class="hero-greeting">Hello, I&rsquo;m</span>
+              <h2 class="hero-name">FHARA DIVA</h2>
+            </div>
+
+            <div class="hero-subtitle-badge">
+              <i data-lucide="graduation-cap" size="18"></i>
+              <span
+                >Mahasiswi S1 Teknologi Informasi &mdash; Universitas Teuku
+                Umar</span
+              >
+            </div>
+
+            <p class="hero-desc">
+              Mahasiswi aktif Semester 7 peminatan Sistem Informasi yang
+              berfokus pada perancangan alur sistem, desain antarmuka web &amp;
+              mobile (UI/UX), serta pengelolaan basis data yang terstruktur dan
+              ramah pengguna.
+            </p>
+
+            <div
+              class="hero-tools-dock"
+              aria-label="Main Creative & Tech Tools"
+            >
+              <span class="tool-chip motion-spring-icon" title="Figma">
+                <img src="assets/icons/figma.png" alt="Logo Figma" />
+              </span>
+              <span
+                class="tool-chip motion-spring-icon"
+                title="Kotlin / Android"
+              >
+                <i class="devicon-kotlin-plain colored"></i>
+              </span>
+              <span class="tool-chip motion-spring-icon" title="CSS3">
+                <i class="devicon-css3-plain colored"></i>
+              </span>
+              <span class="tool-chip motion-spring-icon" title="HTML5">
+                <i class="devicon-html5-plain colored"></i>
+              </span>
+              <span class="tool-chip motion-spring-icon" title="MySQL">
+                <i class="devicon-mysql-plain colored"></i>
+              </span>
+              <span class="tool-chip motion-spring-icon" title="Python">
+                <img src="assets/icons/python.png" alt="Logo Python" />
+              </span>
+              <span class="tool-chip motion-spring-icon" title="Java">
+                <img src="assets/icons/java.png" alt="Logo Java" />
+              </span>
+              <span class="tool-chip motion-spring-icon" title="Canva">
+                <img src="assets/icons/canva.png" alt="Logo Canva" />
+              </span>
+              <span class="tool-chip motion-spring-icon" title="Blender">
+                <img src="assets/icons/blender.png" alt="Logo Blender" />
+              </span>
+            </div>
+
+            <div class="hero-cta-group">
+              <a href="#about" class="btn btn-primary motion-btn">
+                <span>Explore My Story</span>
+                <i data-lucide="arrow-down-right" size="18"></i>
+              </a>
+              <a href="#contact" class="btn btn-secondary motion-btn">
+                <span>Contact Me</span>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a
+                href="https://www.instagram.com/divafhara/"
+                target="_blank"
+                rel="noopener"
+                class="social-circle motion-spring-icon"
+                aria-label="Instagram"
+              >
+                <img src="assets/icons/instagram.png" alt="Logo Instagram" />
+              </a>
+              <a
+                href="https://wa.me/6285206109530"
+                target="_blank"
+                rel="noopener"
+                class="social-circle motion-spring-icon"
+                aria-label="WhatsApp"
+              >
+                <img src="assets/icons/whatsapp.png" alt="Logo WhatsApp" />
+              </a>
+              <a
+                href="https://github.com/fharadiva55"
+                target="_blank"
+                rel="noopener"
+                class="social-circle motion-spring-icon"
+                aria-label="GitHub"
+              >
+                <img src="assets/icons/github.png" alt="Logo GitHub" />
+              </a>
+              <a
+                href="mailto:fharadiva55@gmail.com"
+                class="social-circle motion-spring-icon"
+                aria-label="Email"
+              >
+                <i data-lucide="mail" size="18"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scrapbook Ripped Paper Transition -->
+      <div class="ripped-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+          <path
+            fill="var(--bg-primary)"
+            d="M0,0 L1440,0 L1440,18 L1380,26 L1320,14 L1260,29 L1200,19 L1140,32 L1080,15 L1020,28 L960,17 L900,31 L840,16 L780,29 L720,14 L660,27 L600,18 L540,33 L480,15 L420,28 L360,16 L300,30 L240,14 L180,26 L120,17 L60,29 L0,16 Z"
+          ></path>
+        </svg>
+      </div>
+
+      <!-- ======================================================================
+           SECTION 2: ABOUT ME (SUDAH DIKEMBALIKAN KE POLAROID & BIODATA)
+           ====================================================================== -->
+      <section class="about-editorial-section" id="about">
+        <div class="container">
+          <article class="navy-dossier-card motion-reveal">
+            <div class="dossier-top">
+              <div class="polaroid-stack" id="polaroidStack">
+                <svg
+                  class="paperclip-svg"
+                  viewBox="0 0 40 80"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3.2"
+                >
+                  <path
+                    d="M12 22 V58 C12 66 28 66 28 58 V16 C28 6 8 6 8 16 V52 C8 58 20 58 20 52 V24"
+                    stroke-linecap="round"
+                  />
+                </svg>
+
+                <div class="polaroid-back"></div>
+                <div class="polaroid-front">
+                  <img
+                    id="polaroidProfileImg"
+                    src="assets/images/fotoprofil.png"
+                    alt="Polaroid Fhara Diva"
+                    decoding="sync"
+                  />
+                  <div class="polaroid-caption">
+                    curious mind &amp; creative soul
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <p class="dossier-label">Section 02 &bull; About Me</p>
+                <h2 class="dossier-title">Fhara Diva</h2>
+                <p class="dossier-bio">
+                  Saya adalah mahasiswi aktif
+                  <strong
+                    >Semester 7 Program Studi S1 Teknologi Informasi (Peminatan
+                    Sistem Informasi) di Universitas Teuku Umar</strong
+                  >
+                  yang berdomisili di Meulaboh, Kabupaten Aceh Barat.
+                </p>
+                <p class="dossier-bio">
+                  Saya memiliki ketertarikan kuat pada
+                  <strong
+                    >perancangan sistem informasi, desain antarmuka web
+                    &amp; mobile (Figma), pengelolaan database (MySQL, MariaDB,
+                    Firebase)</strong
+                  >, serta pengembangan aplikasi berbasis Web dan Android. Saya
+                  terbiasa bekerja secara terstruktur, komunikatif, dan
+                  adaptif dalam tim.
+                </p>
+
+                <div class="dossier-highlights">
+                  <span class="dossier-tag">Meulaboh, Aceh Barat</span>
+                  <span class="dossier-tag">Peminatan Sistem Informasi</span>
+                  <span class="dossier-tag">UI/UX &amp; System Flow</span>
+                  <span class="dossier-tag">Web &amp; Android Dev</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           SECTION 3: EDUCATION
+           ====================================================================== -->
+      <section class="section-padding" id="education">
+        <div class="container">
+          <div class="section-header motion-reveal">
+            <span class="section-eyebrow">Academic Journey</span>
+            <h2 class="section-title">
+              My <span class="highlight">Education</span> Background
+            </h2>
+            <p class="section-subtitle">
+              Perjalanan pendidikan formal mulai dari jenjang pendidikan dasar
+              hingga perguruan tinggi di Aceh Barat.
+            </p>
+          </div>
+
+          <div class="edu-timeline-grid motion-reveal">
+            <div class="edu-card featured-edu motion-card-tap">
+              <div class="edu-year-pill">
+                2023 &ndash; Sekarang (Semester 7)
+              </div>
+              <h3>Universitas Teuku Umar</h3>
+              <p class="edu-major">
+                S1 Teknologi Informasi &mdash; Peminatan Sistem Informasi
+              </p>
+              <p class="edu-note">
+                Meulaboh, Kabupaten Aceh Barat &bull;
+                Aktif dalam riset data science, pengembangan perangkat lunak,
+                serta organisasi kemahasiswaan HIMATIF.
+              </p>
+            </div>
+
+            <div class="edu-card motion-card-tap">
+              <div class="edu-year-pill">2020 &ndash; 2023</div>
+              <h3>MAN 1 Aceh Barat</h3>
+              <p class="edu-major">Madrasah Aliyah Negeri</p>
+              <p class="edu-note">
+                Aktif mengikuti olimpiade sains dan kompetisi akademik tingkat
+                regional selama masa sekolah menengah atas.
+              </p>
+            </div>
+
+            <div class="edu-card motion-card-tap">
+              <div class="edu-year-pill">2017 &ndash; 2020</div>
+              <h3>MTsN 3 Aceh Barat</h3>
+              <p class="edu-major">Madrasah Tsanawiyah Negeri</p>
+              <p class="edu-note">
+                Menyelesaikan pendidikan menengah pertama dengan prestasi
+                akademik yang konsisten.
+              </p>
+            </div>
+
+            <div class="edu-card motion-card-tap">
+              <div class="edu-year-pill">2011 &ndash; 2017</div>
+              <h3>MIN 11 Aceh Barat</h3>
+              <p class="edu-major">Madrasah Ibtidaiyah Negeri</p>
+              <p class="edu-note">
+                Pendidikan tingkat sekolah dasar di Kabupaten Aceh Barat.
+              </p>
+            </div>
+
+            <div class="edu-card motion-card-tap">
+              <div class="edu-year-pill">2010 &ndash; 2011</div>
+              <h3>TK Bhayangkari</h3>
+              <p class="edu-major">Taman Kanak-Kanak</p>
+              <p class="edu-note">
+                Pendidikan anak usia dini di Meulaboh, Aceh Barat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           SECTION 4: SKILLS
+           ====================================================================== -->
+      <section class="section-padding portfolio-section" id="skills">
+        <div class="container">
+          <div class="section-header motion-reveal">
+            <span class="section-eyebrow">Capabilities &amp; Craft</span>
+            <h2 class="section-title">
+              Technical &amp; Creative <span class="highlight">Skills</span>
+            </h2>
+            <p class="section-subtitle">
+              Penguasaan bahasa pemrograman, basis data, desain antarmuka, serta
+              perangkat lunak produktivitas.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-panel motion-reveal">
+              <h3 class="panel-title">
+                <i data-lucide="sliders" size="22"></i> Technical &amp;
+                Programming Skills
+              </h3>
+
+              <div class="skill-bar-list" id="skillBarList">
+                <div class="skill-item">
+                  <div class="skill-item-top">
+                    <span
+                      >UI/UX Design &amp; System Flow (Figma, Canva,
+                      Draw.io)</span
+                    >
+                    <span class="skill-percent">92%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" data-progress="92"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-item-top">
+                    <span>Web Development (HTML5, CSS3, JavaScript)</span>
+                    <span class="skill-percent">88%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" data-progress="88"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-item-top">
+                    <span
+                      >Mobile &amp; Programming (Kotlin, Java, Python,
+                      C++)</span
+                    >
+                    <span class="skill-percent">85%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" data-progress="85"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-item-top">
+                    <span>Database Management (MySQL, MariaDB, Firebase)</span>
+                    <span class="skill-percent">87%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" data-progress="87"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-item-top">
+                    <span>Microsoft Office (Word, Excel, PowerPoint)</span>
+                    <span class="skill-percent">94%</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill" data-progress="94"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-panel motion-reveal">
+              <h3 class="panel-title">
+                <i data-lucide="layers" size="22"></i> Stack &amp; Soft Skills
+              </h3>
+
+              <div class="soft-skills-wrap">
+                <span class="soft-sticker motion-btn">Figma</span>
+                <span class="soft-sticker motion-btn">Kolaborasi Tim</span>
+                <span class="soft-sticker motion-btn">Canva</span>
+                <span class="soft-sticker motion-btn">Python</span>
+                <span class="soft-sticker motion-btn">Kotlin</span>
+                <span class="soft-sticker motion-btn">Java</span>
+                <span class="soft-sticker motion-btn">C++</span>
+                <span class="soft-sticker motion-btn">MySQL</span>
+                <span class="soft-sticker motion-btn">MariaDB</span>
+                <span class="soft-sticker motion-btn">Firebase</span>
+                <span class="soft-sticker motion-btn">MS Excel &amp; Word</span>
+              </div>
+
+              <div class="achievement-mini-list">
+                <div
+                  class="ach-card interactive-card-item motion-card-tap"
+                  data-detail="cert_sql_ai"
+                  role="button"
+                  tabindex="0"
+                >
+                  <div class="ach-icon">
+                    <i data-lucide="database" size="20"></i>
+                  </div>
+                  <div class="ach-info">
+                    <h4>Fundamental SQL &amp; SQL with AI</h4>
+                    <p>Sertifikasi DQLab &bull; Klik untuk detail kredensial</p>
+                  </div>
+                </div>
+
+                <div
+                  class="ach-card interactive-card-item motion-card-tap"
+                  data-detail="cert_python"
+                  role="button"
+                  tabindex="0"
+                >
+                  <div class="ach-icon">
+                    <i data-lucide="code" size="20"></i>
+                  </div>
+                  <div class="ach-info">
+                    <h4>Python &amp; R Fundamental for Data Science</h4>
+                    <p>Sertifikasi DQLab &bull; Klik untuk detail kredensial</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           SECTION 5: EXPERIENCE & ACHIEVEMENT
+           ====================================================================== -->
+      <section class="about-editorial-section" id="experience">
+        <div class="container">
+          <div class="section-header motion-reveal" style="color: #fff8f0">
+            <span class="section-eyebrow">Track Record</span>
+            <h2 class="section-title" style="color: #ffffff">
+              Experience &amp; <span class="highlight">Achievement</span>
+            </h2>
+            <p
+              class="section-subtitle"
+              style="color: var(--text-on-navy-muted)"
+            >
+              Pengalaman magang industri, pengabdian masyarakat, organisasi,
+              serta pencapaian lomba akademik tingkat regional maupun
+              internasional. Klik kartu mana saja untuk membuka dokumentasi
+              &amp; detail.
+            </p>
+          </div>
+
+          <div class="exp-tab-bar motion-reveal">
+            <button class="exp-tab-btn active motion-btn" data-exp-tab="all">
+              Semua (Experience &amp; Achievement)
+            </button>
+            <button class="exp-tab-btn motion-btn" data-exp-tab="exp">
+              Experience &amp; Organization
+            </button>
+            <button class="exp-tab-btn motion-btn" data-exp-tab="ach">
+              Achievements &amp; Honors
+            </button>
+          </div>
+
+          <div class="exp-ach-grid">
+            <article
+              class="exp-card interactive-card-item motion-card-tap motion-reveal"
+              data-exp-type="exp"
+              data-detail="exp_kp"
+              role="button"
+              tabindex="0"
+            >
+              <div class="exp-card-top">
+                <span class="exp-badge"
+                  >Kerja Praktik (30 Hari) &bull; 2026</span
+                >
+                <span class="click-hint">Lihat Detail &rarr;</span>
+              </div>
+              <h3>PT Telekomunikasi Internet Indonesia Cabang Meulaboh</h3>
+              <p>
+                Merancang prototipe antarmuka web (UI) sistem informasi internal
+                divisi Human Capital &amp; General Affairs (HC &amp; GA)
+                menggunakan Figma dan pemetaan alur kerja TCSD.
+              </p>
+            </article>
+
+            <article
+              class="exp-card interactive-card-item motion-card-tap motion-reveal"
+              data-exp-type="exp"
+              data-detail="exp_kkn"
+              role="button"
+              tabindex="0"
+            >
+              <div class="exp-card-top">
+                <span class="exp-badge"
+                  >Kuliah Kerja Nyata &bull; 2026</span
+                >
+                <span class="click-hint">Lihat Detail &rarr;</span>
+              </div>
+              <h3>Desa Panton Krueng, Kec. Panga &mdash; Aceh Jaya</h3>
+              <p>
+                Melaksanakan program pengabdian masyarakat berupa branding
+                kemasan produk olahan kacang lokal UMKM, perhitungan HPP, dan
+                penyusunan profil desa.
+              </p>
+            </article>
+
+            <article
+              class="exp-card interactive-card-item motion-card-tap motion-reveal"
+              data-exp-type="exp"
+              data-detail="exp_himatif"
+              role="button"
+              tabindex="0"
+            >
+              <div class="exp-card-top">
+                <span class="exp-badge">Organisasi &bull; 2025</span>
+                <span class="click-hint">Lihat Detail &rarr;</span>
+              </div>
+              <h3>Divisi Dana dan Usaha &mdash; HIMATIF UTU</h3>
+              <p>
+                Mengelola program kewirausahaan dan pendanaan mandiri untuk
+                mendukung agenda Himpunan Mahasiswa Teknologi Informasi
+                Universitas Teuku Umar.
+              </p>
+            </article>
+
+            <article
+              class="exp-card interactive-card-item motion-card-tap motion-reveal"
+              data-exp-type="ach"
+              data-detail="award_malaysia"
+              role="button"
+              tabindex="0"
+            >
+              <div class="exp-card-top">
+                <span class="exp-badge ach-badge"
+                  >Finalis Internasional &bull; 2026</span
+                >
+                <span class="click-hint">Lihat Detail &rarr;</span>
+              </div>
+              <h3>Finalis Kompetisi Esai Tingkat Internasional (Malaysia)</h3>
+              <p>
+                Terpilih sebagai finalis karya tulis esai inovasi teknologi
+                inklusif pada ajang kompetisi mahasiswa di Malaysia.
+              </p>
+            </article>
+
+            <article
+              class="exp-card interactive-card-item motion-card-tap motion-reveal"
+              data-exp-type="ach"
+              data-detail="award_isat"
+              role="button"
+              tabindex="0"
+            >
+              <div class="exp-card-top">
+                <span class="exp-badge ach-badge"
+                  >Juara 1 Regional &bull; 2022</span
+                >
+                <span class="click-hint">Lihat Detail &rarr;</span>
+              </div>
+              <h3>
+                Juara 1 Kompetisi Matematika &amp; Industrial Contest ISAT XI
+              </h3>
+              <p>
+                Meraih peringkat pertama pada perlombaan bidang matematika &amp;
+                industrial contest tingkat MAN regional Meulaboh.
+              </p>
+            </article>
+
+            <article
+              class="exp-card interactive-card-item motion-card-tap motion-reveal"
+              data-exp-type="ach"
+              data-detail="award_ofika"
+              role="button"
+              tabindex="0"
+            >
+              <div class="exp-card-top">
+                <span class="exp-badge ach-badge"
+                  >Juara 1 Olimpiade &bull; 2021</span
+                >
+                <span class="click-hint">Lihat Detail &rarr;</span>
+              </div>
+              <h3>Juara 1 Olimpiade Fisika &amp; Matematika (OFIKA)</h3>
+              <p>
+                Meraih Juara 1 kategori Olimpiade Fisika dan Matematika (OFIKA)
+                pada ajang kompetisi akademik CRANE 5th.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           SECTION 6: PORTFOLIO (4 KARTU SERTIFIKAT BERGAMBAR DITEMPATKAN DI SINI)
+           ====================================================================== -->
+      <section class="section-padding portfolio-section" id="portfolio">
+        <div class="container">
+          <div class="section-header motion-reveal">
+            <span class="section-eyebrow"
+              >Selected Works &amp; Credentials</span
+            >
+            <h2 class="section-title">
+              Featured
+              <span class="highlight">Portfolio &amp; Certificates</span>
+            </h2>
+            <p class="section-subtitle">
+              Gunakan filter kategori di bawah atau klik kartu proyek/sertifikat
+              untuk melihat pratinjau lengkap.
+            </p>
+          </div>
+
+          <div
+            class="filter-bar motion-reveal"
+            role="tablist"
+            aria-label="Filter Kategori Proyek dan Sertifikat"
+          >
+            <button class="filter-btn motion-btn active" data-filter="all">
+              All Items
+            </button>
+            <button class="filter-btn motion-btn" data-filter="uiux">
+              UI/UX Design
+            </button>
+            <button class="filter-btn motion-btn" data-filter="web">
+              Web &amp; Mobile Apps
+            </button>
+            <button class="filter-btn motion-btn" data-filter="certificate">
+              Certificates (4)
+            </button>
+          </div>
+
+          <div class="portfolio-grid" id="portfolioGrid">
+            <!-- Project 1 -->
+            <article
+              class="project-card motion-reveal motion-card-tap"
+              data-category="uiux"
+              data-project="hris"
+            >
+              <div class="project-thumb thumb-hris">
+                <span class="thumb-badge">UI/UX Design &bull; KP</span>
+                <div class="thumb-mockup-title">
+                  OneHCGA &mdash; Telnet Indonesia
+                </div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">
+                  Desain UI Sistem HC &amp; GA (Kerja Praktik)
+                </h3>
+                <p class="project-desc">
+                  Perancangan prototipe antarmuka web sistem informasi internal
+                  Human Capital &amp; General Affairs pada PT Telekomunikasi
+                  Internet Indonesia Cabang Meulaboh.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">Figma</span>
+                  <span class="tech-tag">Draw.io</span>
+                  <span class="tech-tag">TCSD</span>
+                </div>
+                <button type="button" class="project-footer-btn">
+                  <span>Lihat Detail Proyek</span>
+                  <i data-lucide="arrow-up-right" size="18"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article
+              class="project-card motion-reveal motion-card-tap"
+              data-category="web"
+              data-project="kopikas"
+            >
+              <div class="project-thumb thumb-kopikas">
+                <span class="thumb-badge">Android App &bull; POS</span>
+                <div class="thumb-mockup-title">KopiKas Point of Sale</div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">
+                  KopiKas &mdash; Aplikasi Kasir Kedai Kopi
+                </h3>
+                <p class="project-desc">
+                  Aplikasi kasir Android berbasis Kotlin, Jetpack Compose, Room
+                  Database, dan Retrofit untuk pencatatan transaksi kedai kopi.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">Kotlin</span>
+                  <span class="tech-tag">Jetpack Compose</span>
+                  <span class="tech-tag">Room DB</span>
+                </div>
+                <button type="button" class="project-footer-btn">
+                  <span>Lihat Detail Proyek</span>
+                  <i data-lucide="arrow-up-right" size="18"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article
+              class="project-card motion-reveal motion-card-tap"
+              data-category="web"
+              data-project="digitalcv"
+            >
+              <div class="project-thumb thumb-web">
+                <span class="thumb-badge">Web Development</span>
+                <div class="thumb-mockup-title">Personal Digital CV</div>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Personal Interactive Digital CV</h3>
+                <p class="project-desc">
+                  Website CV &amp; portofolio interaktif 7 bagian dengan
+                  navigasi glassmorphism, mode gelap/terang, dan animasi Motion.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">Motion JS</span>
+                </div>
+                <button type="button" class="project-footer-btn">
+                  <span>Lihat Detail Proyek</span>
+                  <i data-lucide="arrow-up-right" size="18"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Certificate 1 -->
+            <article
+              class="project-card motion-reveal motion-card-tap"
+              data-category="certificate"
+              data-project="cert_sql_ai"
+            >
+              <div class="project-thumb thumb-cert has-img">
+                <img
+                  src="assets/images/cert-sql-ai.jpg"
+                  alt="Sertifikat Guide to Learn SQL with AI at DQLab"
+                  class="thumb-cover-img"
+                />
+                <span class="thumb-badge">Certificate &bull; 08 Jan 2025</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">
+                  Guide to Learn SQL with AI at DQLab
+                </h3>
+                <p class="project-desc">
+                  Sertifikat kelulusan DQLab &times; Xeratic &times; UMN untuk
+                  penguasaan kueri SQL berbantuan kecerdasan buatan.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">DQLab</span>
+                  <span class="tech-tag">SQL</span>
+                  <span class="tech-tag">#DQLABAI003WDMWOV</span>
+                </div>
+                <button type="button" class="project-footer-btn">
+                  <span>Lihat Kredensial</span>
+                  <i data-lucide="award" size="18"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Certificate 2 -->
+            <article
+              class="project-card motion-reveal motion-card-tap"
+              data-category="certificate"
+              data-project="cert_python"
+            >
+              <div class="project-thumb thumb-cert has-img">
+                <img
+                  src="assets/images/cert-python.jpg"
+                  alt="Sertifikat Python Fundamental for Data Science"
+                  class="thumb-cover-img"
+                />
+                <span class="thumb-badge">Certificate &bull; 22 Mar 2024</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">
+                  Python Fundamental for Data Science
+                </h3>
+                <p class="project-desc">
+                  Sertifikat kompetensi dasar pemrograman Python untuk
+                  pengolahan dan analisis data dari DQLab &times; Xeratic
+                  &times; UMN.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">DQLab</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">#DQLABINTP1HLMSWS</span>
+                </div>
+                <button type="button" class="project-footer-btn">
+                  <span>Lihat Kredensial</span>
+                  <i data-lucide="award" size="18"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Certificate 3 -->
+            <article
+              class="project-card motion-reveal motion-card-tap"
+              data-category="certificate"
+              data-project="cert_r_fund"
+            >
+              <div class="project-thumb thumb-cert has-img">
+                <img
+                  src="assets/images/cert-r-fund.jpg"
+                  alt="Sertifikat R Fundamental for Data Science"
+                  class="thumb-cover-img"
+                />
+                <span class="thumb-badge">Certificate &bull; 21 Mar 2024</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">R Fundamental for Data Science</h3>
+                <p class="project-desc">
+                  Sertifikat penyelesaian modul fundamental bahasa pemrograman R
+                  untuk ilmu data dari DQLab &times; Xeratic &times; UMN.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">DQLab</span>
+                  <span class="tech-tag">R Language</span>
+                  <span class="tech-tag">#DQLABINTR1NJHFTO</span>
+                </div>
+                <button type="button" class="project-footer-btn">
+                  <span>Lihat Kredensial</span>
+                  <i data-lucide="award" size="18"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Certificate 4 -->
+            <article
+              class="project-card motion-reveal motion-card-tap"
+              data-category="certificate"
+              data-project="cert_intro_r"
+            >
+              <div class="project-thumb thumb-cert has-img">
+                <img
+                  src="assets/images/cert-intro-r.jpg"
+                  alt="Sertifikat Introduction to Data Science with R"
+                  class="thumb-cover-img"
+                />
+                <span class="thumb-badge">Certificate &bull; 20 Mar 2024</span>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">
+                  Introduction to Data Science with R
+                </h3>
+                <p class="project-desc">
+                  Sertifikat pengantar konsep Data Science dan penerapan dasar R
+                  bersama DQLab &times; Xeratic &times; Universitas Multimedia
+                  Nusantara.
+                </p>
+                <div class="project-tags">
+                  <span class="tech-tag">DQLab</span>
+                  <span class="tech-tag">Data Science</span>
+                  <span class="tech-tag">#DQLABBGINRVARLFF</span>
+                </div>
+                <button type="button" class="project-footer-btn">
+                  <span>Lihat Kredensial</span>
+                  <i data-lucide="award" size="18"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           SECTION 7: CONTACT ME
+           ====================================================================== -->
+      <section class="section-padding" id="contact">
+        <div class="container">
+          <div class="section-header motion-reveal">
+            <span class="section-eyebrow">Let&rsquo;s Connect</span>
+            <h2 class="section-title">
+              Contact <span class="highlight">Me</span>
+            </h2>
+            <p class="section-subtitle">
+              Hubungi saya melalui formulir interaktif di bawah ini atau
+              langsung terhubung lewat WhatsApp, Instagram, maupun Email.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info-card motion-reveal">
+              <h3>Let&rsquo;s make your ideas bloom!</h3>
+              <p>
+                Terbuka untuk diskusi proyek desain UI/UX, perancangan sistem
+                informasi, maupun kolaborasi pengembangan aplikasi.
+              </p>
+
+              <div class="contact-methods">
+                <a
+                  href="https://wa.me/6285206109530"
+                  target="_blank"
+                  rel="noopener"
+                  class="method-item motion-card-tap"
+                >
+                  <div class="method-icon">
+                    <i data-lucide="phone" size="20"></i>
+                  </div>
+                  <div>
+                    <span>WhatsApp / Telepon (Klik untuk Chat)</span>
+                    <strong>+62 852-0610-9530</strong>
+                  </div>
+                </a>
+
+                <a
+                  href="https://www.instagram.com/divafhara/"
+                  target="_blank"
+                  rel="noopener"
+                  class="method-item motion-card-tap"
+                >
+                  <div class="method-icon">
+                    <img
+                      src="assets/icons/instagram.png"
+                      alt="Instagram Icon"
+                      width="20"
+                      height="20"
+                    />
+                  </div>
+                  <div>
+                    <span>Instagram</span>
+                    <strong>@divafhara</strong>
+                  </div>
+                </a>
+
+                <a
+                  href="mailto:fharadiva55@gmail.com"
+                  class="method-item motion-card-tap"
+                >
+                  <div class="method-icon">
+                    <i data-lucide="mail" size="20"></i>
+                  </div>
+                  <div>
+                    <span>Email</span>
+                    <strong>fharadiva55@gmail.com</strong>
+                  </div>
+                </a>
+
+                <div class="method-item">
+                  <div class="method-icon">
+                    <i data-lucide="map-pin" size="20"></i>
+                  </div>
+                  <div>
+                    <span>Domisili</span>
+                    <strong
+                      >Jl. Malem Diwa, Kuta Padang &bull; Meulaboh, Aceh
+                      Barat</strong
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-card motion-reveal">
+              <form id="contactForm" novalidate>
+                <div class="form-group" id="groupName">
+                  <label for="senderName" class="form-label"
+                    >Nama Lengkap</label
+                  >
+                  <input
+                    type="text"
+                    id="senderName"
+                    class="form-control"
+                    placeholder="Masukkan nama Anda..."
+                    required
+                  />
+                  <div class="error-msg">
+                    Nama lengkap wajib diisi (minimal 3 karakter).
+                  </div>
+                </div>
+
+                <div class="form-group" id="groupEmail">
+                  <label for="senderEmail" class="form-label"
+                    >Alamat Email</label
+                  >
+                  <input
+                    type="email"
+                    id="senderEmail"
+                    class="form-control"
+                    placeholder="nama@contoh.com"
+                    required
+                  />
+                  <div class="error-msg">
+                    Masukkan format alamat email yang valid.
+                  </div>
+                </div>
+
+                <div class="form-group" id="groupMessage">
+                  <label for="senderMessage" class="form-label">Pesan</label>
+                  <textarea
+                    id="senderMessage"
+                    rows="4"
+                    class="form-control"
+                    placeholder="Tuliskan pesan atau detail kolaborasi Anda..."
+                    required
+                  ></textarea>
+                  <div class="error-msg">
+                    Pesan tidak boleh kosong (minimal 10 karakter).
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 12px; flex-wrap: wrap">
+                  <button
+                    type="submit"
+                    class="btn btn-primary motion-btn"
+                    style="flex: 1; justify-content: center"
+                  >
+                    <span>Kirim Pesan</span>
+                    <i data-lucide="send" size="18"></i>
+                  </button>
+
+                  <button
+                    type="button"
+                    id="sendWhatsappBtn"
+                    class="btn btn-secondary motion-btn"
+                    style="justify-content: center"
+                  >
+                    <i data-lucide="message-circle" size="18"></i>
+                    <span>Kirim via WhatsApp</span>
+                  </button>
+                </div>
+
+                <div class="form-feedback" id="formFeedback" role="status">
+                  <i data-lucide="check-circle-2" size="20"></i>
+                  <span id="feedbackText"
+                    >Terima kasih! Pesan Anda berhasil dikirim.</span
+                  >
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================================================
+       DETAIL MODAL POPUP
+       ======================================================================== -->
+    <div
+      class="modal-backdrop"
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-box" id="modalBox">
+        <button
+          class="modal-close motion-spring-icon"
+          id="modalClose"
+          aria-label="Tutup Modal"
+        >
+          <i data-lucide="x" size="20"></i>
+        </button>
+
+        <span class="modal-category" id="modalCategory">Category</span>
+        <h3 class="modal-title" id="modalTitle">Title</h3>
+
+        <img
+          id="modalImage"
+          src=""
+          alt="Dokumentasi Kegiatan atau Sertifikat"
+          class="modal-preview-img"
+          style="display: none"
+        />
+
+        <p class="modal-overview" id="modalOverview">Description goes here.</p>
+
+        <div class="modal-list-title">Detail &amp; Kontribusi Utama:</div>
+        <ul class="modal-features" id="modalFeatures"></ul>
+
+        <div class="project-tags" id="modalTags"></div>
+
+        <div
+          style="margin-top: 22px; display: flex; gap: 12px; flex-wrap: wrap"
+        >
+          <a
+            href="#contact"
+            class="btn btn-primary motion-btn"
+            id="modalActionBtn"
+          >
+            <span>Diskusikan / Hubungi Saya</span>
+            <i data-lucide="arrow-right" size="16"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; 2026 <strong>Fhara Diva</strong> &mdash; Personal Digital CV
+          &amp; Portfolio.
+        </p>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top motion-spring-icon"
+      id="backToTop"
+      aria-label="Kembali ke Atas"
+      title="Back to Top"
+    >
+      <i data-lucide="arrow-up" size="20"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
